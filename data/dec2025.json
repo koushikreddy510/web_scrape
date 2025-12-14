@@ -1,0 +1,634 @@
+[
+  {
+    "symbol": "ID_1285826",
+    "name": "Marc Technocrats",
+    "result_date": "Sep 2025",
+    "sales": "32.2",
+    "net_profit": "5.76",
+    "yoy_sales_growth": "\u21e1 48%",
+    "yoy_profit_growth": "\u21e1 52%",
+    "extra": {
+      "market_cap": "161 Cr",
+      "pe": "17.0",
+      "ebidt": "7.76"
+    }
+  },
+  {
+    "symbol": "ID_1285827",
+    "name": "Global Ocean",
+    "result_date": "Sep 2025",
+    "sales": "107",
+    "net_profit": "4.54",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "ebidt": "5.21"
+    }
+  },
+  {
+    "symbol": "EROSMEDIA",
+    "name": "Eros Intl.Media",
+    "result_date": "Sep 2025",
+    "sales": "9.92",
+    "net_profit": "-20.6",
+    "yoy_sales_growth": "\u21e3 39%",
+    "yoy_profit_growth": "\u21e3 76%",
+    "extra": {
+      "market_cap": "74.9 Cr",
+      "ebidt": "-19.2"
+    }
+  },
+  {
+    "symbol": "EXCELSOFT",
+    "name": "Excelsoft Tech.",
+    "result_date": "Sep 2025",
+    "sales": "64.8",
+    "net_profit": "10.1",
+    "yoy_sales_growth": "\u21e1 21%",
+    "yoy_profit_growth": "\u21e1 20%",
+    "extra": {
+      "market_cap": "1,133 Cr",
+      "pe": "31.7",
+      "ebidt": "17.0"
+    }
+  },
+  {
+    "symbol": "ID_1285821",
+    "name": "HRS Aluglaze",
+    "result_date": "Sep 2025",
+    "sales": "26.3",
+    "net_profit": "4.54",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "market_cap": "185 Cr",
+      "pe": "35.9",
+      "ebidt": "8.44"
+    }
+  },
+  {
+    "symbol": "IVRCLINFRA",
+    "name": "IVRCL",
+    "result_date": "Sep 2025",
+    "sales": "1.53",
+    "net_profit": "-903",
+    "yoy_sales_growth": "\u21e3 77%",
+    "yoy_profit_growth": "\u21e3 22%",
+    "extra": {
+      "market_cap": "31.3 Cr",
+      "ebidt": "-8.24"
+    }
+  },
+  {
+    "symbol": "526445",
+    "name": "Indrayani Biotec",
+    "result_date": "Sep 2025",
+    "sales": "36.0",
+    "net_profit": "0.91",
+    "yoy_sales_growth": "\u21e1 17%",
+    "yoy_profit_growth": "\u21e3 25%",
+    "extra": {
+      "market_cap": "61.9 Cr",
+      "ebidt": "2.45"
+    }
+  },
+  {
+    "symbol": "IMPEXFERRO",
+    "name": "Impex Ferro Tech",
+    "result_date": "Sep 2025",
+    "sales": "0.00",
+    "net_profit": "-1.81",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": "\u21e1 2%",
+    "extra": {
+      "market_cap": "15.9 Cr",
+      "ebidt": "-0.15"
+    }
+  },
+  {
+    "symbol": "ID_1084",
+    "name": "Gammon India",
+    "result_date": "Sep 2025",
+    "sales": "10.9",
+    "net_profit": "-317",
+    "yoy_sales_growth": "\u21e1 54%",
+    "yoy_profit_growth": "\u21e3 83%",
+    "extra": {
+      "market_cap": "61.0 Cr",
+      "ebidt": "4.46"
+    }
+  },
+  {
+    "symbol": "KSR",
+    "name": "KSR Footwear",
+    "result_date": "Sep 2025",
+    "sales": "42.4",
+    "net_profit": "-9.15",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "market_cap": "31.8 Cr",
+      "ebidt": "-9.10"
+    }
+  },
+  {
+    "symbol": "540715",
+    "name": "Sagar Diamonds",
+    "result_date": "Sep 2025",
+    "sales": "0.00",
+    "net_profit": "-0.01",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": "\u21e1 99%",
+    "extra": {
+      "market_cap": "16.4 Cr",
+      "pe": "411",
+      "ebidt": "-0.36"
+    }
+  },
+  {
+    "symbol": "GML",
+    "name": "Galaxy Medicare",
+    "result_date": "Sep 2025",
+    "sales": "18.7",
+    "net_profit": "2.02",
+    "yoy_sales_growth": "\u21e1 9%",
+    "yoy_profit_growth": "\u21e1 18%",
+    "extra": {
+      "market_cap": "34.4 Cr",
+      "pe": "9.4",
+      "ebidt": "2.86"
+    }
+  },
+  {
+    "symbol": "ID_1285824",
+    "name": "Shyam Dhani Ind.",
+    "result_date": "Sep 2025",
+    "sales": "63.8",
+    "net_profit": "4.20",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "market_cap": "143 Cr",
+      "pe": "17.7",
+      "ebidt": "8.65"
+    }
+  },
+  {
+    "symbol": "FLEXITUFF",
+    "name": "Flexituff Vent.",
+    "result_date": "Sep 2025",
+    "sales": "5.69",
+    "net_profit": "-18.0",
+    "yoy_sales_growth": "\u21e3 93%",
+    "yoy_profit_growth": "\u21e3 52%",
+    "extra": {
+      "market_cap": "48.8 Cr",
+      "ebidt": "-3.37"
+    }
+  },
+  {
+    "symbol": "CAPILLARY",
+    "name": "Capillary Tech.",
+    "result_date": "Sep 2025",
+    "sales": "359",
+    "net_profit": "1.03",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "market_cap": "5,705 Cr",
+      "pe": "403.2",
+      "ebidt": "36.5"
+    }
+  },
+  {
+    "symbol": "526195",
+    "name": "Neogem India",
+    "result_date": "Sep 2025",
+    "sales": "0.00",
+    "net_profit": "-0.09",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": "\u21e1 0%",
+    "extra": {
+      "market_cap": "3.20 Cr",
+      "ebidt": "-0.09"
+    }
+  },
+  {
+    "symbol": "ID_1285726",
+    "name": "Shipwaves Online",
+    "result_date": "Sep 2025",
+    "sales": "41.0",
+    "net_profit": "4.69",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "market_cap": "170 Cr",
+      "pe": "14.9",
+      "ebidt": "7.89"
+    }
+  },
+  {
+    "symbol": "544610",
+    "name": "Workmates Core2",
+    "result_date": "Sep 2025",
+    "sales": "74.7",
+    "net_profit": "9.09",
+    "yoy_sales_growth": "\u21e1 56%",
+    "yoy_profit_growth": "\u21e1 30%",
+    "extra": {
+      "market_cap": "541 Cr",
+      "pe": "33.6",
+      "ebidt": "13.0"
+    }
+  },
+  {
+    "symbol": "ID_1285818",
+    "name": "Unisem Agritech",
+    "result_date": "Sep 2025",
+    "sales": "51.3",
+    "net_profit": "3.50",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "market_cap": "73.7 Cr",
+      "pe": "17.3",
+      "ebidt": "5.93"
+    }
+  },
+  {
+    "symbol": "UTLSOLAR",
+    "name": "Fujiyama Power",
+    "result_date": "Sep 2025",
+    "sales": "568",
+    "net_profit": "62.9",
+    "yoy_sales_growth": "\u21e1 73%",
+    "yoy_profit_growth": "\u21e1 97%",
+    "extra": {
+      "market_cap": "6,275 Cr",
+      "pe": "33.5",
+      "ebidt": "103"
+    }
+  },
+  {
+    "symbol": "PWL",
+    "name": "Physicswallah",
+    "result_date": "Sep 2025",
+    "sales": "1,051",
+    "net_profit": "69.7",
+    "yoy_sales_growth": "\u21e1 26%",
+    "yoy_profit_growth": "\u21e1 62%",
+    "extra": {
+      "market_cap": "38,889 Cr",
+      "ebidt": "181"
+    }
+  },
+  {
+    "symbol": "ID_1285814",
+    "name": "Pajson Agro",
+    "result_date": "Sep 2025",
+    "sales": "118",
+    "net_profit": "14.2",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "market_cap": "281 Cr",
+      "pe": "13.8",
+      "ebidt": "21.1"
+    }
+  },
+  {
+    "symbol": "ID_1285817",
+    "name": "Park Medi World",
+    "result_date": "Sep 2025",
+    "sales": "809",
+    "net_profit": "139",
+    "yoy_sales_growth": "\u21e1 17%",
+    "yoy_profit_growth": "\u21e1 17%",
+    "extra": {
+      "market_cap": "6,997 Cr",
+      "pe": "31.0",
+      "ebidt": "217"
+    }
+  },
+  {
+    "symbol": "ID_1285819",
+    "name": "ICICI AMC",
+    "result_date": "Sep 2025",
+    "sales": "2,949",
+    "net_profit": "1,618",
+    "yoy_sales_growth": "\u21e1 20%",
+    "yoy_profit_growth": "\u21e1 21%",
+    "extra": {
+      "market_cap": "1,07,007 Cr",
+      "pe": "36.6",
+      "ebidt": "2,210"
+    }
+  },
+  {
+    "symbol": "ID_1285820",
+    "name": "Ashwini Contain.",
+    "result_date": "Sep 2025",
+    "sales": "54.9",
+    "net_profit": "9.91",
+    "yoy_sales_growth": "\u21e1 20%",
+    "yoy_profit_growth": "\u21e1 82%",
+    "extra": {
+      "market_cap": "213 Cr",
+      "pe": "13.9",
+      "ebidt": "19.0"
+    }
+  },
+  {
+    "symbol": "507155",
+    "name": "Jagatjit Inds.",
+    "result_date": "Sep 2025",
+    "sales": "64.6",
+    "net_profit": "-27.9",
+    "yoy_sales_growth": "\u21e3 53%",
+    "yoy_profit_growth": "\u21e3 253%",
+    "extra": {
+      "market_cap": "657 Cr",
+      "ebidt": "-14.4"
+    }
+  },
+  {
+    "symbol": "543579",
+    "name": "Naturo Indiabull",
+    "result_date": "Sep 2025",
+    "sales": "0.00",
+    "net_profit": "-0.20",
+    "yoy_sales_growth": "\u21e3 100%",
+    "yoy_profit_growth": "\u21e3 141%",
+    "extra": {
+      "market_cap": "5.68 Cr",
+      "ebidt": "-0.16"
+    }
+  },
+  {
+    "symbol": "CURIS",
+    "name": "Curis Lifescien.",
+    "result_date": "Sep 2025",
+    "sales": "27.9",
+    "net_profit": "4.21",
+    "yoy_sales_growth": "\u21e1 76%",
+    "yoy_profit_growth": "\u21e1 90%",
+    "extra": {
+      "market_cap": "90.6 Cr",
+      "pe": "11.1",
+      "ebidt": "5.99"
+    }
+  },
+  {
+    "symbol": "TENNIND",
+    "name": "Tenneco Clean",
+    "result_date": "Sep 2025",
+    "sales": "1,281",
+    "net_profit": "151",
+    "yoy_sales_growth": "\u21e1 10%",
+    "yoy_profit_growth": "\u21e1 10%",
+    "extra": {
+      "market_cap": "19,090 Cr",
+      "pe": "33.7",
+      "ebidt": "217"
+    }
+  },
+  {
+    "symbol": "530985",
+    "name": "JPT Securities",
+    "result_date": "Sep 2025",
+    "sales": "0.00",
+    "net_profit": "-6.56",
+    "yoy_sales_growth": "\u21e3 100%",
+    "yoy_profit_growth": "\u21e3 32900%",
+    "extra": {
+      "market_cap": "7.08 Cr",
+      "ebidt": "-6.56"
+    }
+  },
+  {
+    "symbol": "530771",
+    "name": "KLG Capital",
+    "result_date": "Sep 2025",
+    "sales": "0.00",
+    "net_profit": "-10.6",
+    "yoy_sales_growth": "\u21e3 100%",
+    "yoy_profit_growth": "\u21e3 21320%",
+    "extra": {
+      "market_cap": "6.37 Cr",
+      "ebidt": "-10.6"
+    }
+  },
+  {
+    "symbol": "511563",
+    "name": "Sanchay Finvest",
+    "result_date": "Sep 2025",
+    "sales": "0.04",
+    "net_profit": "-0.26",
+    "yoy_sales_growth": "\u21e1 116%",
+    "yoy_profit_growth": "\u21e1 94%",
+    "extra": {
+      "market_cap": "7.58 Cr",
+      "ebidt": "-0.03"
+    }
+  },
+  {
+    "symbol": "DHTL",
+    "name": "Docmode Health",
+    "result_date": "Sep 2025",
+    "sales": "17.8",
+    "net_profit": "-0.09",
+    "yoy_sales_growth": "\u21e3 13%",
+    "yoy_profit_growth": "\u21e1 83%",
+    "extra": {
+      "market_cap": "21.6 Cr",
+      "ebidt": "0.80"
+    }
+  },
+  {
+    "symbol": "500054",
+    "name": "Bharti Telecom",
+    "result_date": "Sep 2025",
+    "sales": "3,783",
+    "net_profit": "2,186",
+    "yoy_sales_growth": "\u21e1 107%",
+    "yoy_profit_growth": "\u21e1 141%",
+    "extra": {
+      "ebidt": "3,782"
+    }
+  },
+  {
+    "symbol": "PINELABS",
+    "name": "Pine Labs",
+    "result_date": "Sep 2025",
+    "sales": "650",
+    "net_profit": "5.97",
+    "yoy_sales_growth": "\u21e1 18%",
+    "yoy_profit_growth": "\u21e1 119%",
+    "extra": {
+      "market_cap": "27,230 Cr",
+      "ebidt": "75.3"
+    }
+  },
+  {
+    "symbol": "WAKEFIT",
+    "name": "Wakefit Innovati",
+    "result_date": "Sep 2025",
+    "sales": "724",
+    "net_profit": "35.6",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "market_cap": "6,373 Cr",
+      "ebidt": "85.9"
+    }
+  },
+  {
+    "symbol": "512147",
+    "name": "Kajal Syn & Silk",
+    "result_date": "Sep 2025",
+    "sales": "0.00",
+    "net_profit": "-0.67",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": "\u21e3 12%",
+    "extra": {
+      "ebidt": "-0.17"
+    }
+  },
+  {
+    "symbol": "VALECHAENG",
+    "name": "Valecha Enginee.",
+    "result_date": "Sep 2025",
+    "sales": "10.1",
+    "net_profit": "-37.3",
+    "yoy_sales_growth": "\u21e1 104%",
+    "yoy_profit_growth": "\u21e1 38%",
+    "extra": {
+      "market_cap": "43.3 Cr",
+      "ebidt": "4.13"
+    }
+  },
+  {
+    "symbol": "SHETHJI",
+    "name": "Shreeji Global",
+    "result_date": "Sep 2025",
+    "sales": "295",
+    "net_profit": "11.1",
+    "yoy_sales_growth": "\u21e3 16%",
+    "yoy_profit_growth": "\u21e1 70%",
+    "extra": {
+      "market_cap": "248 Cr",
+      "pe": "14.8",
+      "ebidt": "16.5"
+    }
+  },
+  {
+    "symbol": "544611",
+    "name": "Mahamaya Lifesc.",
+    "result_date": "Sep 2025",
+    "sales": "163",
+    "net_profit": "8.37",
+    "yoy_sales_growth": "\u21e1 12%",
+    "yoy_profit_growth": "\u21e1 15%",
+    "extra": {
+      "market_cap": "323 Cr",
+      "pe": "23.0",
+      "ebidt": "15.4"
+    }
+  },
+  {
+    "symbol": "ENCOMPAS",
+    "name": "Encompass Design",
+    "result_date": "Sep 2025",
+    "sales": "28.2",
+    "net_profit": "5.05",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "market_cap": "274 Cr",
+      "pe": "25.4",
+      "ebidt": "8.85"
+    }
+  },
+  {
+    "symbol": "544641",
+    "name": "K. V. Toys India",
+    "result_date": "Sep 2025",
+    "sales": "80.8",
+    "net_profit": "4.06",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": null,
+    "extra": {
+      "market_cap": "150 Cr",
+      "pe": "114.6",
+      "ebidt": "6.13"
+    }
+  },
+  {
+    "symbol": "FINBUD",
+    "name": "Finbud Financial",
+    "result_date": "Sep 2025",
+    "sales": "139",
+    "net_profit": "5.12",
+    "yoy_sales_growth": "\u21e1 36%",
+    "yoy_profit_growth": "\u21e1 38%",
+    "extra": {
+      "market_cap": "266 Cr",
+      "pe": "27.2",
+      "ebidt": "9.10"
+    }
+  },
+  {
+    "symbol": "EMMVEE",
+    "name": "Emmvee Photovol.",
+    "result_date": "Sep 2025",
+    "sales": "1,131",
+    "net_profit": "238",
+    "yoy_sales_growth": "\u21e1 181%",
+    "yoy_profit_growth": "\u21e1 577%",
+    "extra": {
+      "market_cap": "13,412 Cr",
+      "pe": "23.5",
+      "ebidt": "399"
+    }
+  },
+  {
+    "symbol": "519285",
+    "name": "Tarai Foods",
+    "result_date": "Sep 2025",
+    "sales": "0.00",
+    "net_profit": "-0.11",
+    "yoy_sales_growth": null,
+    "yoy_profit_growth": "\u21e3 320%",
+    "extra": {
+      "market_cap": "11.0 Cr",
+      "ebidt": "-0.07"
+    }
+  },
+  {
+    "symbol": "513119",
+    "name": "Onix Solar",
+    "result_date": "Sep 2025",
+    "sales": "43.4",
+    "net_profit": "-0.76",
+    "yoy_sales_growth": "\u21e1 33262%",
+    "yoy_profit_growth": "\u21e3 607%",
+    "extra": {
+      "market_cap": "591 Cr",
+      "pe": "410.5",
+      "ebidt": "-0.60"
+    }
+  },
+  {
+    "symbol": "519242",
+    "name": "Sarda Proteins",
+    "result_date": "Sep 2025",
+    "sales": "4.30",
+    "net_profit": "0.40",
+    "yoy_sales_growth": "\u21e1 2971%",
+    "yoy_profit_growth": "\u21e1 264%",
+    "extra": {
+      "market_cap": "14.2 Cr",
+      "ebidt": "0.29"
+    }
+  }
+]
